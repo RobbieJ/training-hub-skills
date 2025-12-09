@@ -1,0 +1,20 @@
+{
+  "name": "training-hub-skills",
+  "version": "1.0.0",
+  "description": "Claude Code skills for LLM fine-tuning with Red Hat training-hub (SFT, LoRA, OSFT)",
+  "author": "Robbie Jerrom",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/robbiej/training-hub-skills",
+  "keywords": [
+    "llm",
+    "fine-tuning",
+    "training",
+    "lora",
+    "qlora",
+    "sft",
+    "osft",
+    "vllm",
+    "training-hub"
+  ],
+  "skills": ["."]
+}
